@@ -1,0 +1,33 @@
+# FlexCode Configuration File
+# Copy this to config.yaml and fill in your API keys
+
+# Default model to use (claude, deepseek, or ollama)
+default_model: claude
+
+# Model configurations
+models:
+  claude:
+    api_key: your-anthropic-api-key-here
+    model: claude-3-5-sonnet-20241022
+    max_tokens: 4096
+
+  deepseek:
+    api_key: your-deepseek-api-key-here
+    model: deepseek-chat
+    base_url: https://api.deepseek.com
+    max_tokens: 4096
+
+  ollama:
+    model: llama3.1
+    host: http://localhost:11434
+    max_tokens: 4096
+
+# Conversation settings
+conversation:
+  max_context_messages: 20
+  system_prompt: "You are a helpful coding assistant with access to file operations, bash commands, and git tools. Help users with their coding tasks efficiently and accurately."
+
+# Logging configuration
+logging:
+  level: INFO
+  file: null  # Set to a file path to enable file logging
